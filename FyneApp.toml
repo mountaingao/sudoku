@@ -1,0 +1,6 @@
+[App]
+ID = "com.sudoku.game"
+Name = "数独游戏"
+Version = "1.0.0"
+Build = 1
+Icon = "icon.svg"

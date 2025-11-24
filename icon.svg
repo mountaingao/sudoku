@@ -1,0 +1,24 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="32" fill="#3498db"/>
+  <rect x="32" y="32" width="192" height="192" rx="16" fill="white"/>
+  <!-- 数独网格 -->
+  <g stroke="#3498db" stroke-width="4">
+    <!-- 粗线 -->
+    <line x1="96" y1="32" x2="96" y2="224" stroke-width="6"/>
+    <line x1="160" y1="32" x2="160" y2="224" stroke-width="6"/>
+    <line x1="32" y1="96" x2="224" y2="96" stroke-width="6"/>
+    <line x1="32" y1="160" x2="224" y2="160" stroke-width="6"/>
+    <!-- 细线 -->
+    <line x1="64" y1="32" x2="64" y2="224"/>
+    <line x1="128" y1="32" x2="128" y2="224"/>
+    <line x1="192" y1="32" x2="192" y2="224"/>
+    <line x1="32" y1="64" x2="224" y2="64"/>
+    <line x1="32" y1="128" x2="224" y2="128"/>
+    <line x1="32" y1="192" x2="224" y2="192"/>
+  </g>
+  <!-- 数字示例 -->
+  <text x="64" y="80" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#2c3e50">1</text>
+  <text x="160" y="80" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#2c3e50">9</text>
+  <text x="64" y="192" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#2c3e50">5</text>
+  <text x="192" y="160" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#2c3e50">7</text>
+</svg>
